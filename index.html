@@ -40,9 +40,13 @@
     }
     #output {
       white-space: pre-wrap;
-      line-height: 1.5;
+      line-height: 1.6;
       margin-bottom: 15px;
       font-size: 14px;
+    }
+    a {
+      color: #ffffff;
+      text-decoration: underline;
     }
     .input-line {
       display: flex;
@@ -92,7 +96,7 @@ TYPE 'help' TO VIEW AVAILABLE COMMANDS.<span class="blink">_</span></div>
     const commands = {
       help: "AVAILABLE COMMANDS:\n- manifest : read the oath\n- pages    : access Liber Moth (encrypted archive)\n- verify   : submit final key (usage: verify YOUR_CODE)",
       manifest: "WE ARE NOT A GAME. WE ARE A FILTER.\nONLY THOSE WHO SEE BEYOND THE NOISE WILL REACH THE END.\n3301 -> 3307 -> 3313.",
-      pages: "ARCHIVE LOCKED.\nDOWNLOAD PAGE I: [ВСТАВЬ_ССЫЛКУ_НА_СТРАНИЦУ_1]\nDOWNLOAD PAGE II: [ВСТАВЬ_ССЫЛКУ_НА_СТРАНИЦУ_2]\n\nSOLVE THE RUNES TO UNLOCK THE FINAL KEY."
+      pages: `LIBER MOTH ARCHIVE UNLOCKED:\n\n- <a href="page1.jpg" target="_blank">PAGE I (THRESHOLD)</a>\n- <a href="page2.jpg" target="_blank">PAGE II (CIRCLE)</a>\n- <a href="page3.jpg" target="_blank">PAGE III (NOISE)</a>\n- <a href="page4.jpg" target="_blank">PAGE IV (SILENCE)</a>\n- <a href="page5.jpg" target="_blank">PAGE V (SHADOW)</a>\n\nSOLVE THE RUNES TO UNLOCK THE FINAL KEY.`
     };
 
     input.addEventListener('keydown', function(e) {
@@ -121,3 +125,4 @@ TYPE 'help' TO VIEW AVAILABLE COMMANDS.<span class="blink">_</span></div>
   </script>
 </body>
 </html>
+
